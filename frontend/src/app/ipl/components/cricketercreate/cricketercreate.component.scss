@@ -1,0 +1,121 @@
+/* Body for page (if needed) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #134e5e, #71b280);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Cricketer Form Container */
+.cricketer-form-container {
+    max-width: 600px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, #437380, #71b280);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cricketer-form-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+/* Headings */
+.cricketer-form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #d4e5ea;
+    font-size: 28px;
+}
+
+/* Form Elements */
+.cricketer-form-container form div {
+    margin-bottom: 15px;
+}
+
+.cricketer-form-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #e0f7fa;
+}
+
+.cricketer-form-container input,
+.cricketer-form-container select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #4dd0e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background: rgba(241, 228, 228, 0.859);
+    color: #121212;
+    transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.cricketer-form-container input:focus,
+.cricketer-form-container select:focus {
+    border-color: #1d6e72;
+    background: rgba(255,255,255,0.3);
+    outline: none;
+}
+
+/* Buttons */
+.cricketer-form-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    font-size: 16px;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    background: #0f3a48;
+    cursor: pointer;
+    transition: background 0.5s ease, transform 0.3s ease;
+}
+
+.cricketer-form-container button:hover {
+    background: #134e5e;
+    transform: scale(1.05);
+}
+
+.cricketer-form-container button[disabled] {
+    background: #cccccc;
+    cursor: not-allowed;
+}
+
+/* Error & Success */
+.cricketer-form-container .error {
+    color: #ff8a80;
+    font-size: 14px;
+    text-align: center;
+}
+
+.cricketer-form-container .success {
+    color: #1b803a;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Links */
+.cricketer-form-container a.task-list {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #e0f7fa;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.cricketer-form-container a.task-list:hover {
+    color:#134e5e;
+}

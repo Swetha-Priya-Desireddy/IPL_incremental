@@ -1,0 +1,51 @@
+.cricketer-list-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #437380, #71b280);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(46, 95, 135, 0.1);
+
+  
+    h2 {
+      text-align: center;
+      color: #e0f7fa;
+    }
+  
+    button {
+      display: block;
+      margin: 1rem auto;
+      padding: 0.5rem 1rem;
+      background: #0f3a48;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+  
+      &:hover {
+        background: #134e5e;
+      }
+    }
+  
+    ul {
+      list-style-type: none;
+      padding: 0;
+  
+      li {
+        margin-bottom: 1rem;
+        padding: 1rem;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+  
+        h3 {
+          margin: 0 0 0.5rem 0;
+        }
+  
+        p {
+          margin: 0.2rem 0;
+        }
+      }
+    }
+  }
+  

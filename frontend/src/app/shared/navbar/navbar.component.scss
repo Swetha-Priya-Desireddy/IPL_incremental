@@ -1,0 +1,82 @@
+/* ===== Navbar container ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #134e5e, #71b280); /* teal gradient */
+    color: #e0f7fa; /* light text */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+/* ===== Navbar list ===== */
+.navbar-list {
+    list-style: none;
+    display: flex;
+    gap: 20px; /* space between links */
+    padding: 0;
+    margin: 0;
+}
+
+/* ===== Navbar links ===== */
+.nav-link {
+    text-decoration: none;
+    color: #e0f7fa;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  background: #134e5e;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Active link */
+.nav-link.active {
+    background: linear-gradient(90deg, #0072ff, #00c6ff);
+    color: #fff;
+}
+
+/* App name (no hover effect) */
+.app-name {
+    font-weight: bold;
+    font-size: 20px;
+    cursor: default;
+}
+
+.app-name:hover {
+    background: inherit;
+    color: inherit;
+}
+
+/* Logout button inside <app-logout> */
+app-logout {
+    margin-left: auto;
+}
+
+/* ===== Responsive for small screens ===== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 15px;
+    }
+
+    .navbar-list {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    app-logout {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}

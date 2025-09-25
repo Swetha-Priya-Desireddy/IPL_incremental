@@ -1,0 +1,95 @@
+.match-form-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #437380, #71b280);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(46, 95, 135, 0.1);
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #134e5e, #71b280);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+  
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #d4e5ea;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #e0f7fa;
+}
+  
+  input,
+  select {
+    width: 100%;
+    padding: 10px;
+    
+    
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #0f3a48;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.5s ease, transform 0.3s ease;
+  }
+  
+  
+  button:hover {
+    background: #134e5e;
+    transform: scale(1.05);
+    cursor: not-allowed;
+  }
+  
+  button[disabled] {
+    background-color: #cccccc;
+    cursor: not-allowed;
+  }
+
+  .error {
+    color: red;
+    font-size: 12px;
+  }
+  
+  .success {
+    color: green;
+    font-size: 14px;
+    margin-top: 20px;
+  }
+  
+  a.task-list {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #e0f7fa;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+
+
+
